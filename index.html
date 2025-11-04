@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0">
+    <title>WORDLE</title>
+    <link rel="stylesheet" href="wordle.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title"><h1>WORDLE</h1></div>
+        <div class="wordle">
+            <div id="line1"></div>
+            <div id="line2"></div>
+            <div id="line3"></div>
+            <div id="line4"></div>
+            <div id="line5"></div>
+            <div id="line6"></div>
+        </div>
+
+        <div class="submitButton">
+            <button onclick="newWord()">NEW WORD</button>
+            <button onclick="compare()" id="submit">SUBMIT</button>
+            <p id="test"></p>
+        </div>
+    </div>
+   
+    
+    <script src="wordle.js"></script>
+    
+</body>
+</html>
